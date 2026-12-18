@@ -14,6 +14,6 @@ deployment:
       memory: "256Mi"
 
 hpa:
-minReplicas: 1
-maxReplicas: 10
-averageCPU: 80
+  minReplicas: 1
+  maxReplicas: 10
+  averageCPU: 80
