@@ -98,8 +98,8 @@ spec:
     apiVersion: apps/v1
     kind: Deployment
     name: catalogue
-  minReplicas: "{{ .Values.hpa.minReplicas }}"
-  maxReplicas: "{{ .Values.hpa.maxReplicas }}"
+  minReplicas: "{{ .Values.hpa.minReplicas | default 1 }}"
+  maxReplicas: "{{ .Values.hpa.maxReplicas | default 10 }}"
   metrics:
     - type: Resource
       resource:
