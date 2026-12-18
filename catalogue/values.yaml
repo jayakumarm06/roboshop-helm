@@ -3,7 +3,7 @@ configmap:
 
 deployment:
   replicas: 2
-  imagerURL: jaikumarm06/catalogue
+  imageURL: jaikumarm06/catalogue
   imageVersion: 1.0.0
   resources:
     requests:
